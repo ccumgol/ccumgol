@@ -1,0 +1,21 @@
+# ─────────────────────────────────────────
+#  사이트 기본 설정
+# ─────────────────────────────────────────
+
+# 배포 후 사이트의 실제 주소 (GitHub 사용자 이름으로 변경)
+baseURL = "https://ccumgol.github.io/"
+
+# 사이트 언어 설정
+languageCode = "ko"
+defaultContentLanguage = "ko"
+
+# 브라우저 탭과 검색 결과에 표시될 사이트 이름
+title = "JIWU Mission Network Inc"
+
+# 한국 시간대 (글 날짜가 한국 시간으로 기록됨)
+timeZone = "America/New_York"
+
+# 페이지 주소 형식 설정 (날짜/제목 형식)
+[permalinks]
+  [permalinks.page]
+    posts = '/posts/:year/:month/:slug/'

@@ -1,0 +1,92 @@
+# main menu
+[[main]]
+name = "Home"
+url = "/"
+weight = 1
+
+[[main]]
+name = "About"
+url = "/about"
+weight = 2
+
+[[main]]
+name = "Blog"
+url = "/blog"
+weight = 3
+
+[[main]]
+parent = "Blog"
+name = "Weekly AI Trends"
+url = "/categories/주간-ai-트렌드"
+
+[[main]]
+parent = "Blog"
+name = "Bible Study"
+url = "/categories/성경연구"
+
+[[main]]
+parent = "Blog"
+name = "Second Brain"
+url = "/categories/세컨드브레인"
+
+[[main]]
+parent = "Blog"
+name = "Presentation"
+url = "/categories/프리젠테이션"
+
+[[main]]
+parent = "Blog"
+name = "Affinity"
+url = "/categories/affinity"
+
+[[main]]
+parent = "Blog"
+name = "AI & Tech"
+url = "/categories/tech"
+
+[[main]]
+name = "Class"
+url = "/class"
+weight = 4
+
+[[main]]
+name = "Databank"
+url = "/databank"
+weight = 5
+
+[[main]]
+parent = "Databank"
+name = "Dewdrop Card"
+url = "/databank/dewdrop-card"
+
+[[main]]
+parent = "Databank"
+name = "Resources"
+url = "/databank/resources"
+
+[[main]]
+parent = "Databank"
+name = "Notion Templates"
+url = "/databank/notion-templates"
+
+
+# footer menu
+[[footer]]
+name = "Home"
+url = "/"
+weight = 1
+
+[[footer]]
+name = "About"
+url = "/about"
+weight = 2
+
+[[footer]]
+name = "Blog"
+url = "/blog"
+weight = 3
+
+[[footer]]
+name = "Privacy Policy"
+url = "/privacy-policy"
+weight = 4

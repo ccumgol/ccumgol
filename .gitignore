@@ -1,0 +1,11 @@
+# Hugo 빌드 결과물 (배포 시 자동 생성되므로 Git에 포함 불필요)
+/public/
+/resources/
+/.hugo_build.lock
+
+# 운영체제 자동 생성 파일
+.DS_Store          # Mac
+Thumbs.db          # Windows
+
+# 에디터 설정 파일
+.vscode/settings.json

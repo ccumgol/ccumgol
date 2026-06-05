@@ -1,0 +1,95 @@
+############# English navigation ##############
+
+# main menu
+[[main]]
+name = "Home"
+url = "/"
+weight = 1
+
+[[main]]
+name = "About"
+url = "/about"
+weight = 2
+
+[[main]]
+name = "Blog"
+url = "/blog"
+weight = 3
+
+[[main]]
+parent = "Blog"
+name = "주간 AI 트렌드"
+url = "/categories/주간-ai-트렌드"
+
+[[main]]
+parent = "Blog"
+name = "성경연구"
+url = "/categories/성경연구"
+
+[[main]]
+parent = "Blog"
+name = "세컨드브레인"
+url = "/categories/세컨드브레인"
+
+[[main]]
+parent = "Blog"
+name = "프리젠테이션"
+url = "/categories/프리젠테이션"
+
+[[main]]
+parent = "Blog"
+name = "Affinity"
+url = "/categories/affinity"
+
+[[main]]
+parent = "Blog"
+name = "AI & Tech"
+url = "/categories/tech"
+
+[[main]]
+name = "Class"
+url = "/class"
+weight = 4
+
+[[main]]
+name = "Databank"
+url = "/databank"
+weight = 5
+
+[[main]]
+parent = "Databank"
+name = "이슬비전도카드"
+url = "/databank/dewdrop-card"
+
+[[main]]
+parent = "Databank"
+name = "자료실"
+url = "/databank/resources"
+
+[[main]]
+parent = "Databank"
+name = "노션 템플릿"
+url = "/databank/notion-templates"
+
+
+# footer menu
+[[footer]]
+name = "Home"
+url = "/"
+weight = 1
+
+[[footer]]
+name = "About"
+url = "/about"
+weight = 2
+
+[[footer]]
+name = "Blog"
+url = "/blog"
+weight = 3
+
+[[footer]]
+name = "Privacy Policy"
+url = "/privacy-policy"
+weight = 4
+

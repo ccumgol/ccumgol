@@ -1,0 +1,13 @@
+# Korean language
+[ko]
+label = "Ko"
+locale = "ko-kr"
+contentDir = "content/korean"
+weight = 1
+
+# English language
+[en]
+label = "En"
+locale = "en-us"
+contentDir = "content/english"
+weight = 2
